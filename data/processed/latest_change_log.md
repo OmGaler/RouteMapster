@@ -1,55 +1,30 @@
 ### Data update
-- Routes (+4 -3 ~9) | Stops (+3 -2) | Freq (~54) | Dest (~2) | Alloc: 470 GM -> AL, 80 GM -> A, S2 A -> C, 678 allocated to HO, 969 removed from GW
+- Routes (+7 -17 ~13) | Stops (+8 -0) | Freq (~18)
 
 ### Route geometry changes
-- Added routes: 681R, UL16, UL51, UL53
-- Removed routes: T6, UL3, UL40
-- Updated route geometries: 19, 204, 253, 38, 4, 406, H20, N207, N38
+- Added routes: UL1, UL19, UL3, UL36, UL40, UL74, UL9
+- Removed routes: N20U, UL13, UL18, UL2, UL29, UL29A, UL35, UL37, UL37A, UL41, UL5, UL50, UL69, UL7, UL71, UL78, UL8
+- Updated route geometries: 185, 208, 253, 263, 43, 467, 625, 679, 75, H20, N43, T3, UL90
 
 ### Stop changes
-- Added stops: 210021002840, 210021003980, 490002524SC
-- Removed stops: 210021002820, 210021003990
+- Added stops: 490000269R, 490002486WFP, 490002490PR, 490002525RT, 490002526GB, 490002526GC, 490002527GR, 490002528RE
 
 ### Frequency changes
-- 122 am peak increased from 4.0 to 4.5 bph
-- 122 pm peak increased from 5.0 to 5.5 bph
-- 122 weekend increased from 4.5 to 5.0 bph
-- 14 pm peak decreased from 7.5 to 7.0 bph
-- 14 weekend decreased from 6.0 to 5.5 bph
-- 151 pm peak decreased from 5.5 to 5.0 bph
-- 151 offpeak decreased from 5.5 to 5.0 bph
-- 163 am peak decreased from 6.5 to 6.0 bph
-- 163 weekend increased from 5.0 to 6.0 bph
-- 164 pm peak increased from 6.0 to 6.5 bph
-- 212 am peak increased from 5.5 to 6.5 bph
-- 212 pm peak increased from 6.0 to 7.5 bph
-- 212 offpeak increased from 5.5 to 7.0 bph
-- 22 pm peak decreased from 6.0 to 5.5 bph
-- 22 offpeak decreased from 6.0 to 5.5 bph
-- 22 weekend increased from 5.0 to 5.5 bph
-- 253 pm peak decreased from 7.5 to 7.0 bph
-- 261 am peak increased from 4.5 to 5.0 bph
-- 261 pm peak increased from 4.5 to 5.0 bph
-- 261 offpeak increased from 4.5 to 5.0 bph
-- 29 am peak decreased from 11.0 to 10.0 bph
-- 30 am peak decreased from 5.5 to 5.0 bph
-- 30 pm peak decreased from 6.0 to 5.5 bph
-- 30 offpeak decreased from 5.5 to 5.0 bph
-- 36 pm peak decreased from 8.0 to 7.5 bph
-- 370 am peak increased from 5.0 to 5.5 bph
-- 393 weekend increased from 4.0 to 4.5 bph
-- 453 pm peak decreased from 7.5 to 6.5 bph
-- 453 overnight increased from 2.5 to 4.0 bph
-- 465 pm peak increased from 1.5 to 2.0 bph
-- ...and 24 more
-
-### Destination changes
-- 19 outbound destination changed from Parkgate Road to Victoria
-- 253 outbound destination changed from Euston to Mornington Crescent
-
-### Allocation changes
-- 470 GM -> AL
-- 80 GM -> A
-- S2 A -> C
-- 678 allocated to HO
-- 969 removed from GW
+- 1 pm peak increased from 5.5 to 6.0 bph
+- 1 weekend increased from 4.5 to 6.0 bph
+- 190 am peak decreased from 4.0 to 3.0 bph
+- 190 pm peak decreased from 4.0 to 3.0 bph
+- 190 offpeak decreased from 4.0 to 3.0 bph
+- 260 offpeak decreased from 5.0 to 4.5 bph
+- 260 weekend decreased from 4.5 to 4.0 bph
+- 36 weekend increased from 5.0 to 8.0 bph
+- 370 weekend increased from 4.0 to 5.0 bph
+- 4 am peak decreased from 6.5 to 6.0 bph
+- 4 pm peak increased from 5.5 to 6.0 bph
+- 413 am peak decreased from 4.0 to 3.0 bph
+- 413 pm peak decreased from 4.0 to 3.0 bph
+- 413 offpeak decreased from 4.0 to 3.0 bph
+- 413 weekend increased from 2.0 to 3.0 bph
+- 493 pm peak increased from 4.0 to 4.5 bph
+- N36 overnight decreased from 3.0 to 2.5 bph
+- N36 weekend increased from 5.0 to 7.5 bph
